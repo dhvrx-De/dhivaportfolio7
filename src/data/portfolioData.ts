@@ -92,7 +92,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     title: 'Programming',
     icon: 'code',
     accent: 'terracotta',
+<<<<<<< HEAD
     skills: ['Python', 'c', 'cpp(c++)', 'java'],
+=======
+    skills: ['Python'],
+>>>>>>> 290fc5749ef871c31830e9220cb50bfd0077baa6
   },
   {
     index: '02',
